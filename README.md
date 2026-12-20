@@ -23,4 +23,4 @@ MIT licence. Contributions welcome — see CONTRIBUTING.md.
 
 ## Download
 
-`GITHUB-ZALO-FACEBOOK-CHAT-SALES-SCRIPTS-FREE-V1-1-12.zip` — the current free package (v1.1.12, clean audited build). Unzip it and use the `SKILL.md` inside with your AI agent.
+`GITHUB-ZALO-FACEBOOK-CHAT-SALES-SCRIPTS-FREE-V1-1-13.zip` — the current free package (v1.1.13, clean audited build). Unzip it and use the `SKILL.md` inside with your AI agent.
